@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+</html>
+<head link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naga Reddy Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>Naga Reddy</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Hi, I'm Naga Reddy 👋</h1>
+        <p>Aspiring Software Engineer</p>
+        <button onclick="sayHello()">Say Hello</button>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science student passionate about AI, web development,
+            and building impactful projects.
+        </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project">
+            <h3>Project 1</h3>
+            <p>Simple website using HTML, CSS, JS</p>
+        </div>
+
+        <div class="project">
+            <h3>Project 2</h3>
+            <p>AI-based idea (future project)</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: nagareddy@email.com</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<section id="home" class="hero" data-aos="fade-up">
+    <section id="about" data-aos="fade-right">
+        <section id="projects" data-aos="zoom-in">
+            <section id="contact" data-aos="fade-left">
+
+            </section>
+        </section>
+    </section>
+</section>
